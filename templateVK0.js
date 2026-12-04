@@ -974,6 +974,15 @@
   /**
    * NECESSITY POSTING
    **/
+  function normalizeText(text) {
+    return text
+    .replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]/g, "") // Удаляем суррогатные пары (в том числе большинство эмодзи)
+    .replace(/[\uFE0E\uFE0F\u200D]/g, "")
+    .replace(/\s+/g, " ")
+    .trim()
+    .toLowerCase();
+  }
+
   function checkNecessityPosting() {
     if (isSkipCurrPost) {
       skipPosting();
@@ -1053,7 +1062,8 @@
       console.log("Проверяем, наш ли пост...");
       console.log(myPostText);
       console.log(blockTextPostFirst.outerText);
-      let isOurMessageText = blockTextPostFirst.outerText.includes(myPostText);
+      let isOurMessageText = normalizeText(blockTextPostFirst.outerText)
+      .includes(normalizeText(myPostText));
       if ((postUserIdFirst.slice(-9) === idUser) && isOurMessageText) {
         console.log("Опаньки... Мой пост уже есть! Уходим!");
         skipPosting();
