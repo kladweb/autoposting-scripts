@@ -3,7 +3,7 @@
 // @author       You
 // @match        https://vk.ru/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=vk.ru
-// @run-at       document-body
+// @run-at       document-end
 // ==/UserScript==
 
 (function () {
@@ -130,7 +130,7 @@
     }).then(tasks => {
       console.log("tasks: ", tasks[0].groupsScope);
       gettingGroups = tasks[0].groupsScope;
-      startChecking();
+      delayAct(openMenu, 5000);
     }).catch(error => {
       console.log("Ошибка 2!");
       console.log("Пробуем ещй раз!");
@@ -140,30 +140,74 @@
     });
   }
 
-  function startChecking() {
-    const linkSubscr = document.querySelector('.redesigned-group-main-action');
-    console.log(linkSubscr);
-    if (linkSubscr) {
-      const textSubscr = linkSubscr.textContent;
-      if (textSubscr.trim() === "В избранном") {
-        console.log("Уже в избранном");
-        loadNewDataAndGo();
-        return;
-      }
-      if (textSubscr.trim() === "Избранное") {
-        console.log("CLICK !!!!!!!!!!!!!!!!!!!!!!!");
-        linkSubscr.click();
-        setTimeout(() => {
-          startChecking();
-        }, 7000);
-        return;
-      }
-      console.log("Вообще что-то непонятное! Давай пробовать ещё раз!");
-      console.log("textSubscr: ", textSubscr.trim());
-      setTimeout(() => {
-        startChecking();
-      }, 7000);
+  function delayAct(action, delay = 3000) {
+    console.log(action?.name);
+    return (setTimeout(action, delay));
+  }
+
+  function openMenu() {
+    const btn = document.querySelector('button[aria-label="Ещё"]');
+    if (btn) {
+      console.log(btn);
+      btn.click();
+      delayAct(startChecking);
+    } else {
+      delayAct(openMenu, 3000);
     }
+  }
+
+  function startChecking() {
+    const linkSubYes = document.evaluate(
+      '//div[normalize-space(text())="В избранном"]',
+      document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null
+    ).singleNodeValue;
+    const linkSubNo = document.evaluate(
+      '//div[normalize-space(text())="Избранное"]',
+      document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null
+    ).singleNodeValue;
+
+    if (linkSubYes && linkSubNo) {
+      console.log("КАКАЯ-ТО ШЛЯПА. НИЧЕГО НЕ ПОНИМАЮ!");
+      return;
+    }
+
+    if (linkSubNo) {
+      console.log("CLICK !!!!!!!!!!!!!!!!!!!!!!!");
+      linkSubNo.click();
+      delayAct(startChecking);
+      return;
+    }
+
+    if (linkSubYes) {
+      console.log("Уже в избранном");
+      loadNewDataAndGo();
+      return;
+    }
+
+
+    // const linkSubscr = document.querySelector('.redesigned-group-main-action');
+    // console.log("linkSubscr: ", linkSubscr);
+    // if (linkSubscr) {
+    //   const textSubscr = linkSubscr.textContent;
+    //   if (textSubscr.trim() === "В избранном") {
+    //     console.log("Уже в избранном");
+    //     loadNewDataAndGo();
+    //     return;
+    //   }
+    //   if (textSubscr.trim() === "Избранное") {
+    //     console.log("CLICK !!!!!!!!!!!!!!!!!!!!!!!");
+    //     linkSubscr.click();
+    //     setTimeout(() => {
+    //       startChecking();
+    //     }, 7000);
+    //     return;
+    //   }
+    //   console.log("Вообще что-то непонятное! Давай пробовать ещё раз!");
+    //   console.log("textSubscr: ", textSubscr.trim());
+    //   setTimeout(() => {
+    //     startChecking();
+    //   }, 7000);
+    // }
   }
 
 
@@ -174,12 +218,13 @@
     }
 
     console.log("DATA_SET: ", groupsPostSend);
-    return fetch('https://6ad7e28e95e98f36aef2d318.mockapi.io/subscr1/1', {
+    return fetch('https://689069c9944bf437b595d196.mockapi.io/subscr1/1', {
       method: 'PUT',
       headers: {'content-type': 'application/json'},
       // Send your data in the request body as JSON
       body: JSON.stringify(groupsPostSend)
     }).then(res => {
+      console.log("res.ok: ", res.ok);
       if (res.ok) {
         console.log(res.ok);
         const newGroup = `https://vk.ru/${gettingGroups[0][1]}`
@@ -188,8 +233,9 @@
           window.location.href = newGroup;
         }, 3000);
         return res.json();
+      } else {
+        console.log("Ошибка 3!")
       }
-      console.log("Ошибка 3!")
     }).catch(error => {
       console.log("Ошибка 4!")
     })
