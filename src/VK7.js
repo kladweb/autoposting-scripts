@@ -11,7 +11,7 @@
 (function () {
   'use strict';
   const idUser = '475895010';
-  const posts = {iedemtv: "iedem-tv"};
+  const posts = {tvteam: "TV.Team", iedemtv: "iedem-tv"};
   const VKName = "vk7";
 
   // === TEMPLATE START ===

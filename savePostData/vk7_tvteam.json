@@ -1,0 +1,93 @@
+{
+  "id": "vk7_tvteam",
+  "inner_type": "wall_wallpost",
+  "attachments": [
+    {
+      "type": "link",
+      "source_url": "https://tv.team/420774",
+      "link": {
+        "url": "https://tv.team/420774",
+        "caption": "TV.Team",
+        "id": "",
+        "is_favorite": false,
+        "photo": {
+          "album_id": -27,
+          "date": 1767783674,
+          "id": 457546707,
+          "owner_id": 2000042954,
+          "sizes": [
+            {
+              "height": 34,
+              "type": "s",
+              "width": 75,
+              "url": "https://sun9-26.userapi.com/impg/nzzchqZpYCHnnUbZsXSf9M2luh0mZ2WVgZ6bVA/0ttrXdh0H6k.jpg?size=75x34&quality=96&sign=2b1968b73fb693d8ddb28bd5c1d53e4c&c_uniq_tag=nZFCrZePM412NJXPgLZNOonD05996XCPqlGFUPNzyHY&type=share"
+            },
+            {
+              "height": 58,
+              "type": "m",
+              "width": 130,
+              "url": "https://sun9-26.userapi.com/impg/nzzchqZpYCHnnUbZsXSf9M2luh0mZ2WVgZ6bVA/0ttrXdh0H6k.jpg?size=130x58&quality=96&sign=0876c639d22b52fd448abd40df21441a&c_uniq_tag=6gaO1k5qL6dvpQJKgP_3o4o_qcWCk1y40oLBK8A-vMY&type=share"
+            },
+            {
+              "height": 67,
+              "type": "x",
+              "width": 150,
+              "url": "https://sun9-26.userapi.com/impg/nzzchqZpYCHnnUbZsXSf9M2luh0mZ2WVgZ6bVA/0ttrXdh0H6k.jpg?size=150x67&quality=96&sign=c8fd2d509442278677cb8b3f194a5d4d&c_uniq_tag=1Av9l4kT_4A6jWRrfMYQxkIpjUqh5Gz1P9-3SPdOa6U&type=share"
+            },
+            {
+              "height": 350,
+              "type": "y",
+              "width": 756,
+              "url": "https://sun9-25.userapi.com/Hhd8ZeUsiUjIoE-ir5uQa1aqXELt7pe2cpPZNQ/fhF51nTBGQ0.jpg"
+            },
+            {
+              "height": 87,
+              "type": "o",
+              "width": 130,
+              "url": "https://sun9-53.userapi.com/OpFBwejmIVupGkTndDw9vv7FN56xD_VmXa2RIw/yLu_an9pqLE.jpg"
+            },
+            {
+              "height": 140,
+              "type": "p",
+              "width": 260,
+              "url": "https://sun9-26.userapi.com/impg/nzzchqZpYCHnnUbZsXSf9M2luh0mZ2WVgZ6bVA/0ttrXdh0H6k.jpg?size=260x140&quality=96&crop=45,0,446,240&sign=d0c6031f78a61c2aa2039c015e0ead49&c_uniq_tag=HUNsWgF81fzZDITYFX6tQZkJfn3kxXs682slkYKuYao&type=share"
+            },
+            {
+              "height": 213,
+              "type": "q",
+              "width": 320,
+              "url": "https://sun9-36.userapi.com/mj3eLKwgSvQsL0yrreprMfwHzhY7u-CRSd5HnQ/SOY_DPKXYII.jpg"
+            },
+            {
+              "height": 340,
+              "type": "r",
+              "width": 510,
+              "url": "https://sun9-52.userapi.com/EzghGNX8s39KTxYThByscKe2OHPVWSirNm-WAA/rDkex6ARqp4.jpg"
+            },
+            {
+              "height": 240,
+              "type": "l",
+              "width": 537,
+              "url": "https://sun9-26.userapi.com/impg/nzzchqZpYCHnnUbZsXSf9M2luh0mZ2WVgZ6bVA/0ttrXdh0H6k.jpg?size=537x240&quality=96&sign=69daf65b9daa941994cdc846112a8321&c_uniq_tag=OnHu4-tkIOuHQO5t0mVkWEDYrOdJP-mF4A2FCUGqESQ&type=share"
+            }
+          ],
+          "text": "",
+          "web_view_token": "154dff6e14076a622f",
+          "has_tags": false
+        },
+        "preview_page": "",
+        "preview_url": "",
+        "title": "TV.Team — 4,200+ IPTV Channels | 20,000+ Movies | Sports HD/4K",
+        "target": "internal"
+      },
+      "parsed": true
+    }
+  ],
+  "text": "TV_Team - это новый уровень телевидения!\nЧеткая и гладкая картинка по цене от $1.2/мес.\nЕсть повременный тариф - $0.08/час (все каналы).\nEPG, чат поддержки, 2 одновременных устройства включены в любой пакет.\n4200+ каналов. Тестовый период на 3 дня БЕСПЛАТНО!",
+  "_attachments_list": [],
+  "_commentsEnabled": true,
+  "_notificationsEnabled": true,
+  "_attachmentsViewKey": "CAROUSEL",
+  "_photoAttachmentsCrop": {},
+  "_coOwnersIds": []
+}
