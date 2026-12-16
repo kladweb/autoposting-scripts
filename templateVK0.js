@@ -1181,8 +1181,21 @@
       postCreateButton.click();
       delayAct(checkAdditionalClick, delayM);
     } else {
-      console.log("Не нашли кнопку создать")
-      delayAct(enterToBookMarks, delayL);
+      console.log("Не нашли кнопку создать");
+      console.log("Пробуем подписаться...");
+      delayAct(checkSubscribe, delayL);
+    }
+  }
+
+  function checkSubscribe() {
+    const subscribeButton = [...document.querySelectorAll('button')]
+    .find(el => el.textContent.trim() === 'Подписаться');
+    if (subscribeButton) {
+      subscribeButton.click();
+      delayAct(clickCreatePost, delayL);
+    } else {
+      console.log("Не получилось ничего.");
+      delayAct(enterToBookMarks);
     }
   }
 
