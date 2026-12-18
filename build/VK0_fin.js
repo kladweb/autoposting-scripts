@@ -28,6 +28,7 @@
     id358923511: "Анна Егорова",
     pasha_dubrovsky: "Паша Дубровский",
     satiptv: "Людвиг Ванбетховен",
+    bns032: "Николай Батурский",
     id498222294: "My Bbktv (cbilling)",
     diwissmio: "Diwiss Iptv",
     id28464576: "Vadym Kolomiets",
