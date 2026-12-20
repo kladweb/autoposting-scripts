@@ -1237,15 +1237,18 @@
       isSkipCurrPost = false;
       delayAct(clickCloseDraftPost, delayM);
     } else {
-      // nextClickAction('[data-testid="posting_submit_button"]', checkPostSubmit, delayL);
-      // const buttonSave = document.evaluate(`//node()[normalize-space(text())='Опубликовать']`, document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue;
       const buttonSave = [...document.querySelectorAll('button')].find(el => el.textContent.trim() === 'Опубликовать');
-
       if (buttonSave) {
         buttonSave.click();
         delayAct(checkPostSubmit, delayM);
       } else {
         console.log("Не могу сохранить пост...");
+        const openDraft = [...document.querySelectorAll('button')].find(el => el.textContent.trim() === 'Далее');
+        if (openDraft) {
+          console.log("Обнаружено, что мы зависли на Далее...");
+          delayAct(clickOpenDraftPost, delayM);
+          return;
+        }
         delayAct(clickSavePost, delayL);
       }
     }
