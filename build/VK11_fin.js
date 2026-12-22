@@ -919,7 +919,8 @@
   function enterToCurrentGroup() {
     enableButton(buttonsSet.skipPost.domElement);
     const groupHref = `/${groupsForPublish[currentNumberGr][1]}`;
-    const linkGroup = document.querySelector(`.group_link[href^="${groupHref}"]`);
+    // const linkGroup = document.querySelector(`.group_link[href^="${groupHref}"]`);
+    const linkGroup = document.querySelector(`a[href^="${groupHref}"]`);
     if (linkGroup) {
       console.log("linkGroup: ", linkGroup);
       linkGroup.click();
