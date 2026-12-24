@@ -1061,11 +1061,13 @@
     console.log(blockTextPostFirst);
     if (blockTextPostFirst) {
       console.log("Проверяем, наш ли пост...");
-      console.log(myPostText);
-      console.log(blockTextPostFirst.outerText);
+      console.log(normalizeText(blockTextPostFirst.outerText));
       let isOurMessageText = normalizeText(blockTextPostFirst.outerText)
       .includes(normalizeText(myPostText));
-      if ((postUserIdFirst.slice(-9) === idUser) && isOurMessageText) {
+      console.log(postUserIdFirst);
+      console.log(postUserIdFirst.slice(3));
+      console.log(idUser);
+      if ((postUserIdFirst.slice(3) === idUser) && isOurMessageText) {
         console.log("Опаньки... Мой пост уже есть! Уходим!");
         skipPosting();
         return;
