@@ -4,15 +4,15 @@
 // @match        https://vk.ru/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=vk.com
 // @run-at       document-end
-// @updateURL    https://raw.githubusercontent.com/kladweb/autoposting-scripts/refs/heads/main/build/VK6_fin.js
-// @downloadURL  https://raw.githubusercontent.com/kladweb/autoposting-scripts/refs/heads/main/build/VK6_fin.js
+// @updateURL    https://raw.githubusercontent.com/kladweb/autoposting-scripts/refs/heads/main/build/VK10_fin.js
+// @downloadURL  https://raw.githubusercontent.com/kladweb/autoposting-scripts/refs/heads/main/build/VK10_fin.js
 // ==/UserScript==
 
 (function () {
   'use strict';
   const idUser = '591400792';
   const posts = {iedemtv: "iedem-tv"};
-  const VKName = "vk6";
+  const VKName = "vk10";
 
   // version 1.1.5
   const urlBaseDataStat = "https://api.jsonbin.io/v3/b/695ce2ceae596e708fc88b25";
