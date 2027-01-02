@@ -10,8 +10,8 @@
 
 (function () {
   'use strict';
-  const idUser = '463839444';
-  const posts = {viplime: "VipLime", iedemtv: "iedem-tv", ilooktv: 'ILookTV'};
+  const idUser = '200012839000';
+  const posts = {viplime: "VipLime", ilooktv: 'ILookTV'};
   const VKName = "vk6";
 
   // === TEMPLATE START ===
